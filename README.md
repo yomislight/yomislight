@@ -15,7 +15,7 @@ I build websites, video pipelines and trading research tools with Claude Code, a
 | 项目 | 内容 | 视频 |
 |---|---|---|
 | [claude-video-editing](https://github.com/yomislight/claude-video-editing) | 用 Claude Code 剪口播长视频的完整流程和规范，除了 Claude 会员其余全免费 | [观看](https://youtu.be/HD2ZteCF194) |
-| claude-3d-website-starter | 不会写代码，也能做出 3D 产品网站：提示词、参考法、检查清单（即将公开） | 即将上线 |
+| [claude-3d-website-starter](https://github.com/yomislight/claude-3d-website-starter) | 不会写代码，也能做出 3D 产品网站：完整教程、7 个工具清单、提示词、检查清单 | 即将上线 |
 | [grok-bot-listing-guide](https://github.com/yomislight/grok-bot-listing-guide) | Grok Bot 从做好到在商店开卖的上架流程 | [观看](https://youtu.be/gk6r8VI7ZDE) |
 | [ai-stock-prompt-framework](https://github.com/yomislight/ai-stock-prompt-framework) | 用 AI 看股票的 6 步提问框架，附可直接复制的提问词 | — |
 
